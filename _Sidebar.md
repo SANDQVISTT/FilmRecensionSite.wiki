@@ -1,2 +1,2 @@
 - Home https://github.com/SANDQVISTT/FilmRecensionSite
-- Om oss #20
+- Om oss: https://github.com/SANDQVISTT/FilmRecensionSite/issues/20
